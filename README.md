@@ -1,20 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Meet STUDY CAKE, your ultimate companion designed to transform how students manage their academic life, study routines, and personal well-being across every device. Built for real life, STUDY CAKE combines an intelligent academic planner, weekly routine manager, focus lab timer, and habit tracker into one lightning-fast, seamless platform that works effortlessly on your PC, laptop, tablet, and smartphone.
 
-# Run and deploy your AI Studio app
+What makes STUDY CAKE truly special is its robust offline-first architecture coupled with instant multi-device cloud sync. Whether you study offline during a commute or update your schedule across your phone and laptop, your data is always safe, instantly saved, and perfectly synced without ever losing progress. It even tracks your completed routine sessions automatically, encouraging you with warm, positive motivation when you study independently.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/61ce3683-3499-4551-93e9-08f1bd742583
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Say goodbye to academic burnout and disorganized study schedules. STUDY CAKE features workload balancers, stress relief breathing exercises, smart revision labs, and aesthetic progress calendars that keep you motivated and on track every single day. Available as an installable app across iOS, Android, Windows, and macOS, STUDY CAKE adapts to your unique learning style with full bilingual support in English and Bangla. Empower your studies, stay accountable, and achieve your educational goals with confidence using STUDY CAKE.
